@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <Properties>
+    <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+      <Color blue="ff" green="ff" red="ff" type="rgb"/>
+    </Property>
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+    <AuxValue name="designerSize" type="java.awt.Dimension" value="-84,-19,0,5,115,114,0,18,106,97,118,97,46,97,119,116,46,68,105,109,101,110,115,105,111,110,65,-114,-39,-41,-84,95,68,20,2,0,2,73,0,6,104,101,105,103,104,116,73,0,5,119,105,100,116,104,120,112,0,0,2,98,0,0,3,42"/>
+  </AuxValues>
+
+  <Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout">
+    <Property name="useNullLayout" type="boolean" value="false"/>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="jLabel1">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="36" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="e4" green="aa" red="0" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Acerca de MaraPOS"/>
+      </Properties>
+      <Constraints>
+        <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+          <AbsoluteConstraints x="50" y="0" width="350" height="60"/>
+        </Constraint>
+      </Constraints>
+    </Component>
+    <Component class="javax.swing.JLabel" name="HelpText">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="11" style="0"/>
+        </Property>
+        <Property name="horizontalAlignment" type="int" value="2"/>
+        <Property name="text" type="java.lang.String" value="&lt;HTML&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vitae eleifend orci. Nam posuere euismod placerat. In hac habitasse platea dictumst. Phasellus suscipit sed dui sit amet volutpat. Proin finibus metus tortor, in condimentum orci facilisis eu. Nulla blandit gravida facilisis. Sed convallis elit hendrerit faucibus bibendum. Donec mattis quam sed libero iaculis, in interdum felis blandit. Curabitur lorem sem, eleifend ac cursus ac, consectetur id justo. Morbi sagittis, quam a convallis congue, turpis nibh tristique augue, et varius nulla sapien quis massa. Sed et commodo augue, sed lobortis enim. Maecenas libero elit, vehicula et pharetra non, malesuada sed leo.  Nunc eu velit nulla. Nam euismod ornare sapien, viverra vehicula elit semper at. In faucibus mauris sit amet massa ullamcorper, eu dapibus purus euismod. Pellentesque vitae tincidunt metus, in tincidunt metus. Maecenas tincidunt pulvinar varius. Praesent vestibulum volutpat risus, at sagittis nibh tempus at. Curabitur et ullamcorper urna. Phasellus feugiat lorem eget mauris porta laoreet. Curabitur varius augue ac sapien malesuada, nec luctus eros sodales. Duis eu tellus sem. Duis ultricies aliquam sapien, ac congue leo dapibus eget.  Vestibulum porta mi varius eros efficitur, ac sollicitudin erat vulputate. Fusce eget nulla quis leo luctus dictum aliquet vitae nisl. Phasellus eget facilisis lorem, eget accumsan magna. In lorem mi, ornare sit amet nibh eu, efficitur commodo odio. Aliquam fermentum quam ac maximus porttitor. Praesent euismod iaculis metus nec hendrerit. Pellentesque at rhoncus arcu. Praesent id pellentesque ex. Praesent tristique sem in est tempus, vitae dictum risus pharetra. Phasellus vitae varius lectus. Quisque a porta libero. Nullam id leo vel tellus fringilla venenatis.  Integer mi ipsum, congue vitae aliquam in, consequat sit amet sapien. Praesent sodales ante non orci viverra, ac mollis massa fringilla. Sed eu quam finibus, porttitor sapien in, egestas arcu. In feugiat massa lectus, vitae hendrerit tortor suscipit ac. Pellentesque sed eros purus. Nam sodales lectus sed quam sagittis feugiat. Praesent eu pretium enim, quis ullamcorper est. Aliquam semper lectus non facilisis lobortis. Pellentesque eget malesuada neque. Vivamus faucibus sem libero, sit amet tristique leo ultricies sed. Mauris ante sapien, posuere in ullamcorper ac, vulputate quis leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit.  Sed posuere enim sed enim tempus rutrum. Nullam vel turpis non turpis porta aliquam id ac felis. Ut id felis vel purus imperdiet vehicula sed in turpis. Sed bibendum rutrum pellentesque. Etiam nec mauris dui. Nulla facilisi. Vivamus imperdiet, nisl lacinia maximus semper, orci nisl laoreet mauris, tincidunt varius turpis turpis vel leo. Vivamus ac ipsum consequat sapien pharetra egestas nec id risus. Maecenas leo dui, tincidunt ut volutpat nec, dapibus ut dolor. Phasellus sit amet massa quis nisi egestas commodo eget at ex. Aliquam pulvinar dictum tellus non tincidunt. Nam pharetra eros orci, in tempus turpis tincidunt ac. Etiam semper, diam sit amet vulputate pellentesque, felis dolor finibus sapien, a tristique est lorem at lorem. Fusce ac nulla quis mauris efficitur lobortis quis ac nisl. Quisque placerat erat lacus, nec facilisis ligula pellentesque sed.&lt;HTML&gt;"/>
+        <Property name="toolTipText" type="java.lang.String" value=""/>
+        <Property name="verticalAlignment" type="int" value="1"/>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="9"/>
+      </AuxValues>
+      <Constraints>
+        <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+          <AbsoluteConstraints x="50" y="50" width="710" height="550"/>
+        </Constraint>
+      </Constraints>
+    </Component>
+  </SubComponents>
+</Form>
